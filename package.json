@@ -22,8 +22,8 @@
     "check": "npm run validate && npm run manifest:check && npm run lint:md"
   },
   "devDependencies": {
-    "ajv": "^8.17.1",
+    "ajv": "^8.21.0",
     "ajv-formats": "^3.0.1",
-    "markdownlint-cli2": "^0.23.3"
+    "markdownlint-cli2": "^0.25.0"
   }
 }
